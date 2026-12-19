@@ -1,8 +1,8 @@
 # Besiege Git View
 
-<img src="GitView/Resources/thumb.png" alt="thumbnail" width="200" align="right">
+<img src="GitView/Resources/thumb.png" alt="Besiege Git View mod logo" width="200" align="right">
 
-See what changed between two versions of a machine, in [Besiege](https://store.steampowered.com/app/346010/Besiege/).
+See what changed between two versions of a machine, a mod for [Besiege](https://store.steampowered.com/app/346010/Besiege/).
 
 Besiege has kept a backup of your machine every minute and every save for years,
 in `SavedMachines/AutoSave`. Its own versions button drops you in a folder of a
